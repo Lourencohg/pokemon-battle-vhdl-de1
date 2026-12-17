@@ -1,0 +1,8 @@
+v1
+DSP_BALANCING_IMPLEMENTATION,DSP_BLOCKS,renderer:inst3|lpm_mult:Mult1|mult_k5t:auto_generated|mac_out2,
+DSP_BALANCING_IMPLEMENTATION,DSP_BLOCKS,renderer:inst3|lpm_mult:Mult0|mult_m5t:auto_generated|mac_out2,
+DSP_BALANCING_IMPLEMENTATION,DSP_BLOCKS,batalha:inst1|lpm_mult:Mult0|mult_m5t:auto_generated|mac_out2,
+DSP_BALANCING_IMPLEMENTATION,DSP_BLOCKS,renderer:inst3|lpm_mult:Mult5|mult_00t:auto_generated|mac_out2,
+DSP_BALANCING_IMPLEMENTATION,DSP_BLOCKS,renderer:inst3|lpm_mult:Mult3|mult_00t:auto_generated|mac_out2,
+DSP_BALANCING_IMPLEMENTATION,DSP_BLOCKS,renderer:inst3|lpm_mult:Mult4|mult_pus:auto_generated|mac_out2,
+DSP_BALANCING_IMPLEMENTATION,DSP_BLOCKS,renderer:inst3|lpm_mult:Mult2|mult_pus:auto_generated|mac_out2,

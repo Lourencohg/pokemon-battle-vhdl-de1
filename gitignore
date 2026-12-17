@@ -1,0 +1,20 @@
+# Quartus II generated folders & files
+db/
+incremental_db/
+output_files/
+*.qws
+*.bak
+*.rpt
+*.summary
+*.smsg
+*.done
+*.jdi
+*.pin
+*.pof
+*.sof
+
+# Sprites / assets
+sprites.mif
+icones.mif
+paletas.mif
+paletas_icones.mif
